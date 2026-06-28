@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaksi - UAS Pemrograman Web 1</title>
+    <link rel="stylesheet" href="style-198.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">MyMusic<span>Catalog</span></div>
+        <nav>
+            <a href="home-198.html">Beranda</a>
+            <a href="profile-198.html">Profile</a>
+            <a href="transaksi-198.html">Transaksi</a>
+            <a href="login-198.html">Login</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <h2>Form & Data Transaksi</h2>
+        <p class="subtitle">Tema Catalog Lagu Digital (NIM 198)</p>
+        
+        <div class="form-container">
+            <form id="transactionForm">
+                <div class="form-group">
+                    <label>Pilih Katalog Lagu / Album Musik:</label>
+                    <select id="itemSelect" required>
+                        <option value="">-- Pilih Paket Lagu --</option>
+                        <option value="Single Pop Hits Vol.1" data-harga="15000">Single Pop Hits Vol.1 - Rp 15.000</option>
+                        <option value="Full Album Rock Klasik" data-harga="85000">Full Album Rock Klasik - Rp 85.000</option>
+                        <option value="Premium Jazz Bundle" data-harga="120000">Premium Jazz Bundle - Rp 120.000</option>
+                        <option value="Indie Music EP Compilation" data-harga="50000">Indie Music EP Compilation - Rp 50.000</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Jumlah Lisensi / Unduhan:</label>
+                    <input type="number" id="itemQuantity" placeholder="Masukkan jumlah pembelian..." min="1" required>
+                </div>
+                <button type="submit" class="btn-primary">Input Data Transaksi</button>
+            </form>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>No</th>
+                    <th>Nama Paket Lagu</th>
+                    <th>Jumlah</th>
+                    <th>Harga Satuan</th>
+                    <th>Total Harga</th>
+                </tr>
+            </thead>
+            <tbody id="transactionTableBody"></tbody>
+        </table>
+    </div>
+
+    <footer>
+        <p>UAS Pemrograman Web 1 | Intan Sitirawati Toli (NIM 251011750198)</p>
+    </footer>
+
+    <script src="script-198.js"></script>
+</body>
+</html>
